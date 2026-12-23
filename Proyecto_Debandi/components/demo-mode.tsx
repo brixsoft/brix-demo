@@ -9,8 +9,13 @@ import { installDemoApi, resetDemo } from "@/lib/demo/mock-api"
 
 installDemoApi()
 
+// Poner en true para volver a mostrar el botón "DEMO · usuarios de prueba".
+const MOSTRAR_BOTON_DEMO = false
+
 export default function DemoMode() {
   const [abierto, setAbierto] = useState(false)
+
+  if (!MOSTRAR_BOTON_DEMO) return null
 
   const reiniciar = () => {
     resetDemo()

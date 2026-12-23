@@ -19,7 +19,7 @@ import "./globals.css"
 const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"] })
 
 export const metadata: Metadata = {
-  title: "Ferretería Demo",
+  title: "Brix Demo",
   description: "Tu tienda online",
   keywords: "productos",
   generator: '',
